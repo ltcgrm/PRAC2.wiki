@@ -62,4 +62,15 @@ Respecto a los pasajeros sin puerta de embarque, se estudia la probabilidad de q
   
 * **Valores extremos.**
 
+### Análisis de datos
+* **Selección de los grupos de datos que se quieren analizar.**
+* **Comprobación de la normalidad y homogeneidad de la varianza.**
+* **Aplicación de las pruebas estadísticas.**
+
+### Representación de los resultados a partir de tablas y gráficas.
+
+### Conclusiones
+
+
+
 
