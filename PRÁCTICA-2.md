@@ -31,3 +31,5 @@ El conjunto de datos está formado por 891 filas, además del encabezado, con la
 * cabin: Número de cabina.
 * embarked: Puerto de embarque.
 
+Este conjunto de datos puede responder a las causas de las muertes en el naufragio del Titanic, pudiendo establecer modelos sobre las cuasas relativas a la mortandad entre los diferentes tipos de pasajeros.
+También puede facilitar un modelo de interés sobre qué variables han influido en las muertes.
