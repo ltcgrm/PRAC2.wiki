@@ -14,6 +14,8 @@ resolverlo.
 transformación, limpieza y validación) para su posterior análisis.
 
 ## Resolución
+En este apartado, se hará un estudio de la parte teórica de esta actividad. En los ficheros subidos se encuentra el procedimiento paso a paso, tanto el código como los resultados obtenidos.
+
 ### Descripción del dataset. ¿Por qué es importante y qué pregunta/problema pretende responder?
 
 Hemos decidido analizar el dataset  de los pasajeros del Titanic.
@@ -33,3 +35,10 @@ El conjunto de datos está formado por 891 filas, además del encabezado, con la
 
 Este conjunto de datos puede responder a las causas de las muertes en el naufragio del Titanic, pudiendo establecer modelos sobre las cuasas relativas a la mortandad entre los diferentes tipos de pasajeros.
 También puede facilitar un modelo de interés sobre qué variables han influido en las muertes.
+
+### Integración y selección de los datos de interés a analizar.
+Antes de comenzar con la limpieza de los datos, procederemos a realizar la lectura del fichero en formato CSV.
+Además, a través de la función _class_ comprobaremos el tipo de datos al que corresponde cada variable del dataset.
+Por último, se transforma en factor los campos que hemos considerado necesarios, ene ste caso, 'survived' y 'pclass', para finalmente, seleccionar los datos que consideramos de interés.
+
+
