@@ -62,25 +62,35 @@ Respecto a los pasajeros sin puerta de embarque, se estudia la probabilidad de q
   
 * **Valores extremos.**
 
+En estadística, tales como muestras estratificadas, un valor atípico (en inglés outlier) es una observación que es numéricamente distante del resto de los datos. Las estadísticas derivadas de los conjuntos de datos que incluyen valores atípicos serán frecuentemente engañosas. Los valores atípicos pueden ser indicativos de datos que pertenecen a una población diferente del resto de las muestras establecidas.
+En nuestro caso, el único caso con valore extremos, como podemos ver en el pdf que se adjunta, es la edad. Ninguno de estos valores afecta significativamente a nuestro estudio.
+
 ### Análisis de datos
-* **Selección de los grupos de datos que se quieren analizar.**
+
 Tras importar y revisar detalladamente todas las variables incluidas en nuestro dataset, hemos decidido hacer el estudio con los siguientes campos:
 survived, pclass, sex, age, embarked
-
-* **Comprobación de la normalidad y homogeneidad de la varianza.**
 
 Cuando queremos evaluar el grado de asociación o independencia entre una variable cuantitativa y una variable categórica (y recuérdese que ésta clasifica o diferencia a los individuos en grupos, tantos como categorías tiene dicha variable), el procedimiento estadístico inferencial recurre a comparar las medias de la distribuciones de la variable cuantitativa en los diferentes grupos establecidos por la variable categórica. Si ésta tiene solo dos categorías (es dicotómica), la comparación de medias entre dos grupos independientes se lleva a cabo por el test t de Student; si tiene tres o más categorías, la comparación de medias entre tres o más grupos independientes se realiza a través de un modelo matemático más general, el Análisis de la Varianza (ANOVA). 
 
 La distribución normal es una distribución con forma de campana donde las desviaciones estándar sucesivas con respecto a la media establecen valores de referencia para estimar el porcentaje de observaciones de los datos. Estos valores de referencia son la base de muchas pruebas de hipótesis, como las pruebas Z y t.
 
-En nuestro caso, estos estudios no aplican, las variables con las que nos hemos quedado y con las que vamos a realizar el estudio, son todas variables categóricas, no tenemos variables cuantitativas.
+Los procedimientos de los estudios realizados se muestran en el pdf
 
-* **Aplicación de las pruebas estadísticas.**
 
 ### Representación de los resultados a partir de tablas y gráficas.
 
-### Conclusiones
+La representación de todas las pruebas realizadas en esta práctica se muestra en el pdf que se adjunta. En él, además se puede encontrar una explicación detallada del procedimiento.
 
+### Conclusiones
+Los estudios realizados permiten extraer conclusiones sobre la probabilidad de supervivencia  de un pasajero en función de las variables conocidas.
+
+Durante el proceso, se han tenido que imputar datos faltantes y comprobar la existencia de valores atípicos.
+
+Se han realizado pruebas estadísticas sobre un conjunto de datos que se correspondían con diferentes variables relativas al pasaje del naufragio del Titanic.
+
+Las variables utilizadas no se seleccionan de manera definitiva a priori, sino que se han ido ajustando según la necesidad a lo largo del proceso de limpieza y análisis.
+
+Así, mediante un modelo de regresión lineal, podemos hacer predicciones de supervivencia o no según datos de pasajeros del set de datos.
 
 
 
