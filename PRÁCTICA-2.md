@@ -19,25 +19,15 @@ transformación, limpieza y validación) para su posterior análisis.
 Hemos decidido analizar el dataset  de los pasajeros del Titanic.
 
 El conjunto de datos está formado por 891 filas, además del encabezado, con las siguientes variables:
-
-*survived: Supervivencia, si el registro es un cero nos indica que no sobrevivió y con un 1 sí sobrevivio.
+* survived: Supervivencia, si el registro es un cero nos indica que no sobrevivió y con un 1 sí sobrevivio.
 * pclass: clase de ticket. Opciones: 1=Primera, 2= Segunda, 3= Tercera.
-
-**name** Nombre del pasajero.
-
-**sex** Sexo.
-
-**Age** Edad.Si la edad es inferior a 1, aparece fraccional. Además, si esta es estimada, aparecerá de la forma xx.5.
-
-**stbsp** Hermanos o conyuges a bordo del Titanic.
-
-**parch** Padre o hijos a bordo del Titanic.
-
-**ticket** Número del ticket.
-
-**fare** Tarifa del pasajero.
-
-**cabin** Número de cabina.
-
-**embarked** Puerto de embarque.
+* name: Nombre del pasajero.
+* sex: Sexo.
+* age: Edad.Si la edad es inferior a 1, aparece fraccional. Además, si esta es estimada, aparecerá de la forma xx.5.
+* stbsp: Hermanos o conyuges a bordo del Titanic.
+* parch: Padre o hijos a bordo del Titanic.
+* ticket: Número del ticket.
+* fare: Tarifa del pasajero.
+* cabin: Número de cabina.
+* embarked: Puerto de embarque.
 
