@@ -46,7 +46,20 @@ Por último, se transforma en factor los campos que hemos considerado necesarios
 ### Limpieza de los datos.
 
 * **Ceros y elementos vacíos.**
+Utilizamos la función is.na() para comprobar la existencia de datos vacíos en nuestro dataset.
 
+Una vez ejecutado, obtenemos los siguientes resultados:
+* `Pclass` está completo.
+* En `Age` tenemos NAs. Concretamente 177.
+* Tanto `SibSP` como `Parch` tienen valores iguales a cero. Consideramos esto totalmente normal y no requiere análisis, debido a que habrá gran parte de integrantes del pasaje que viajen solos o viajen con alguien pero que no sea de su familia.
+* En la variable `Fare` tenemos valores 0. ¿Esto puede significar que hubiera viajeros que viajasen gratis o que no se tuvieran datos de lo que pagaron? Se supone que, siendo un viaje inaugural, hubo invitados. Por lo tanto, estos valores 0 no se tratarán de modo especial.
+* Tenemos 687 registros que carecen del dato reflejado en `Cabin`.
+* En la variable `Embarked` aparecen dos pasarejos sin clasificar en ninguno de los tres puertos. Estos dos registros los tendremos que tratar.
+
+En este punto, en primer lugar creemos necesario imputar los 177 valores perdidos de la edad. Lo que haremos con la función `kNN` del paquete VIM.
+
+Respecto a los pasajeros sin puerta de embarque, se estudia la probabilidad de que hayan embarcado por una u otra puerta. En este caso, vemos que hay prácticamente la misma probabilidad de que hayan embarcado en C o en S y muy poca en Q. Así que, sabiendo esto, y que la probabilidad total de haber embarcado en uno u otro puerto es bastante mayor de haber embarcado en S. Por lo tanto, asumimos que los dos pasajeros sin puerto, del camarote B28, habrán embarcado en S.
+  
 * **Valores extremos.**
 
 
