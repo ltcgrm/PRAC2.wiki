@@ -1,5 +1,6 @@
-# Detalles de la actividad
-## Descripción
+# Limpieza y validación de datos
+## Detalles de la actividad
+### Descripción
 En esta práctica se elabora un caso práctico orientado a aprender a identificar los datos
 relevantes para un proyecto analítico y usar las herramientas de integración, limpieza,
 validación y análisis de las mismas.
