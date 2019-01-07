@@ -46,6 +46,7 @@ Por último, se transforma en factor los campos que hemos considerado necesarios
 ### Limpieza de los datos.
 
 * **Ceros y elementos vacíos.**
+
 * **Valores extremos.**
 
 
