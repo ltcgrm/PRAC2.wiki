@@ -13,11 +13,13 @@ resolverlo.
 ● Capacidad para aplicar las técnicas específicas de tratamiento de datos (integración,
 transformación, limpieza y validación) para su posterior análisis.
 
-## Descripción del dataset. ¿Por qué es importante y qué pregunta/problema pretende responder?
+## Resolución
+### Descripción del dataset. ¿Por qué es importante y qué pregunta/problema pretende responder?
 
 Hemos decidido analizar el dataset  de los pasajeros del Titanic.
 
 El conjunto de datos está formado por 891 filas, además del encabezado, con las siguientes variables:
+
 *survived: Supervivencia, si el registro es un cero nos indica que no sobrevivió y con un 1 sí sobrevivio.
 * pclass: clase de ticket. Opciones: 1=Primera, 2= Segunda, 3= Tercera.
 
