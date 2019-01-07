@@ -43,4 +43,9 @@ Además, a través de la función _class_ comprobaremos el tipo de datos al que 
 
 Por último, se transforma en factor los campos que hemos considerado necesarios, ene ste caso, 'survived' y 'pclass', para finalmente, seleccionar los datos que consideramos de interés.
 
+### Limpieza de los datos.
+
+* **Ceros y elementos vacíos.**
+* **Valores extremos.**
+
 
