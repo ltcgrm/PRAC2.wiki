@@ -68,11 +68,12 @@ Tras importar y revisar detalladamente todas las variables incluidas en nuestro 
 survived, pclass, sex, age, embarked
 
 * **Comprobación de la normalidad y homogeneidad de la varianza.**
+
 Cuando queremos evaluar el grado de asociación o independencia entre una variable cuantitativa y una variable categórica (y recuérdese que ésta clasifica o diferencia a los individuos en grupos, tantos como categorías tiene dicha variable), el procedimiento estadístico inferencial recurre a comparar las medias de la distribuciones de la variable cuantitativa en los diferentes grupos establecidos por la variable categórica. Si ésta tiene solo dos categorías (es dicotómica), la comparación de medias entre dos grupos independientes se lleva a cabo por el test t de Student; si tiene tres o más categorías, la comparación de medias entre tres o más grupos independientes se realiza a través de un modelo matemático más general, el Análisis de la Varianza (ANOVA). 
 
 La distribución normal es una distribución con forma de campana donde las desviaciones estándar sucesivas con respecto a la media establecen valores de referencia para estimar el porcentaje de observaciones de los datos. Estos valores de referencia son la base de muchas pruebas de hipótesis, como las pruebas Z y t.
 
-En nuestro caso, estos estudios no aplican, las variables con las que nos hemos quedado y con las que vamos a realizar el estudio
+En nuestro caso, estos estudios no aplican, las variables con las que nos hemos quedado y con las que vamos a realizar el estudio, son todas variables categóricas, no tenemos variables cuantitativas.
 
 * **Aplicación de las pruebas estadísticas.**
 
