@@ -64,12 +64,10 @@ Respecto a los pasajeros sin puerta de embarque, se estudia la probabilidad de q
 
 ### Análisis de datos
 * **Selección de los grupos de datos que se quieren analizar.**
-Tras importar y revisar detalladamente todas las variables incluidas en nuestro dataset, hemos decidido hacer el estudio con los siguientes campos
- * * survived
- * pclass
- * sex
- * age
- * embarked
+Tras importar y revisar detalladamente todas las variables incluidas en nuestro dataset, hemos decidido hacer el estudio con los siguientes campos:
+
+survived, pclass, sex, age, embarked
+
 * **Comprobación de la normalidad y homogeneidad de la varianza.**
 * **Aplicación de las pruebas estadísticas.**
 
