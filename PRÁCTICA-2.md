@@ -38,7 +38,9 @@ También puede facilitar un modelo de interés sobre qué variables han influido
 
 ### Integración y selección de los datos de interés a analizar.
 Antes de comenzar con la limpieza de los datos, procederemos a realizar la lectura del fichero en formato CSV.
+
 Además, a través de la función _class_ comprobaremos el tipo de datos al que corresponde cada variable del dataset.
+
 Por último, se transforma en factor los campos que hemos considerado necesarios, ene ste caso, 'survived' y 'pclass', para finalmente, seleccionar los datos que consideramos de interés.
 
 
